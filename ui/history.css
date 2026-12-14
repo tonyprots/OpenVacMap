@@ -1,0 +1,107 @@
+/* History. Wide screens show days on the left and the selected day's runs on the right. */
+.detail:has(.journal) .detailtop,.detail .journal{width:min(1024px,100%)}
+.detail .journal{padding:26px 32px 22px}
+.journal,.forecast,#past-body,.report-body{font-variant-numeric:tabular-nums}
+.journal h2:first-letter{ text-transform:uppercase }
+.journal .month-heading,.journal footer,.past-switch,.month-nav,.forecast,.heat-key,.heat-key span,.run-link{display:flex;align-items:center;gap:12px}
+.journal .month-heading,.journal footer,.past-switch{justify-content:space-between;flex-wrap:wrap}
+.month-nav{min-width:0}
+.month-nav .tool{background:var(--bg);color:var(--ink);border-radius:50%}
+[dir=rtl] .month-nav .tool:first-child svg{transform:scaleX(-1)}
+.month-nav h2{min-width:9ch;text-align:center;overflow-wrap:anywhere}
+.journal .month-heading{margin-bottom:22px}
+.journal .summary{order:1;width:100%;max-width:640px;margin:10px 0 0}
+.journal .summary .metric{gap:8px}
+.journal .summary .metric strong{font-size:30px}
+.journal-columns{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:44px;border-top:1px solid var(--line);padding-top:18px}
+.journal-columns>section,.run-info{min-width:0}
+.journal .section-title{min-height:48px;flex-wrap:wrap}
+.journal button,.past-switch button,.report-body button,#past-body>.soft{white-space:normal;overflow-wrap:anywhere}
+.journal .textbtn{color:var(--accent);font-weight:500;max-width:100%}
+.month-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:18px;align-items:center}
+.month-grid>*{text-align:center;min-width:0}
+.month-grid small{font-size:14px;overflow-wrap:anywhere}
+.month-grid .no-run,.run-day{height:44px;display:grid;place-items:center;line-height:1;font-size:16px}
+.month-grid .no-run{color:var(--muted)}
+.month-grid .run-day{min-width:0;padding:0;justify-content:stretch;line-height:1;background:var(--tint);color:var(--accent-dark);font-weight:600;position:relative}
+.run-day i{height:3px;position:absolute;bottom:5px;max-width:74%;border-radius:2px;background:var(--accent)}
+.month-grid .run-day[aria-pressed=true]{background:var(--accent);color:white}
+.month-grid .run-day[aria-pressed=true] i{background:white}
+.journal .journal-note,.journal footer,#past-body p,.report-body p,.forecast{font-size:14px;color:var(--muted)}
+.journal .journal-note{margin-top:16px}
+.journal .run-items{margin:8px -8px 0;padding:5px}
+.run-items:focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-radius:12px}
+.run-link{min-height:66px;gap:12px;text-align:start;justify-content:flex-start;padding:10px 8px;width:100%;border-radius:12px}
+.run-link+.run-link{margin-top:8px}
+.run-link b{margin-inline-start:auto}
+.run-link svg{color:var(--muted)}
+.run-link .run-info{display:grid;gap:8px;overflow-wrap:anywhere;font-weight:400}
+.journal footer{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}
+.journal .soft,#past-body .soft,.report-body .primary{min-height:44px;padding:8px 16px}
+.forecast{gap:8px;justify-content:center;text-align:center;line-height:1.35;white-space:normal;overflow-wrap:anywhere}
+button.forecast{color:var(--accent);align-self:center}
+#modal:has(#past-body,.report-body){max-width:min(750px,calc(100% - 32px));max-height:calc(100dvh - 40px);overflow:auto}
+#past-body,.report-body{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+#past-body>*+*,.report-body>*+*{margin:0}
+#past-body .error{color:var(--danger)}
+#past-body .segment{max-width:100%}
+#past-body .segment button{padding-block:6px}
+#record-canvas,#report{width:100%;max-height:54dvh;object-fit:contain;display:block}
+#record-canvas{height:min(45dvh,410px);background:#f5f7fa;border-radius:14px;padding:16px}
+#report{border-radius:12px;box-shadow:0 0 0 1px var(--line)}
+.report-body .primary,#past-body .soft{justify-self:end}
+.heat-key{flex-wrap:wrap;gap:10px 20px;font-size:14px}
+.heat-key span{gap:8px}
+.heat-key i{width:13px;height:13px;border-radius:4px;box-shadow:inset 0 0 0 1px #19233116}
+@media(hover:hover){
+ .journal button.run-link:hover,.journal .month-nav button:enabled:hover{background:var(--bg)}
+ .month-grid button.run-day[aria-pressed=false]:hover{background:#d4e4ff}
+}
+@media(min-width:901px){
+ .detail:has(.journal){display:grid;grid-template-rows:auto 1fr;padding-block:22px}
+ .detail:has(.journal) .detailtop{margin-bottom:16px}
+ .detail .journal{display:grid;grid-template-rows:auto 1fr auto;padding-block:20px}
+ .journal .month-heading{display:grid;grid-template-columns:auto 1fr auto;gap:24px;margin-bottom:20px}
+ .journal .summary{order:0;display:flex;justify-content:space-evenly;margin:0}
+ .journal footer{margin-top:16px;padding-top:14px}
+}
+/* Size the desktop list from the available height, independently of the run count. */
+@media(min-width:901px) and (min-height:685px){
+ .journal .run-list{display:grid;grid-template-rows:auto minmax(0,1fr)}
+ .journal .run-items{contain:size;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+ .journal .calendar{display:grid;grid-template-rows:auto 1fr auto}
+ .month-grid{grid-template-rows:auto;grid-auto-rows:minmax(40px,1fr)}
+ .month-grid .no-run,.month-grid .run-day{height:100%;max-height:56px}
+}
+@media(min-width:901px) and (max-height:820px){
+ .detail:has(.journal){padding-block:clamp(10px,calc(8dvh - 45px),20px)}
+ .detail:has(.journal) .detailtop{margin-bottom:8px}
+ .detail .journal{padding-block:clamp(12px,calc(6dvh - 30px),18px)}
+ .journal .month-heading{margin-bottom:8px}
+ .journal .summary .metric strong{font-size:24px}
+ .journal-columns,.journal footer{padding-top:8px}
+ .month-grid,.journal .journal-note,.journal footer{margin-top:8px}
+ .month-grid small{line-height:1.2}
+}
+@media(max-width:900px){
+ .detail .journal{padding:22px}
+ .journal-columns{gap:24px}
+ .journal-columns .section-title{align-items:center}
+}
+@media(max-width:760px){
+ .detail:has(.journal){padding:18px 10px 36px}
+ .detail .journal{padding:18px 14px}
+ .journal-columns{grid-template-columns:minmax(0,1fr)}
+ .journal .summary{gap:10px}
+ .journal .summary .metric strong{font-size:clamp(18px,5vw,25px);white-space:normal;overflow-wrap:anywhere}
+ .journal .month-nav{width:100%;justify-content:space-between}
+ .journal .month-heading .soft{width:100%}
+ .journal .section-title{min-height:40px}
+ .month-grid{gap:8px}
+ .month-grid .run-day{border-radius:9px}
+ .month-grid small{font-size:13px}
+ .month-grid .no-run,.month-grid .run-day{font-size:15px}
+ #modal:has(#past-body,.report-body){padding:18px}
+ #record-canvas{height:min(38dvh,300px);padding:8px}
+ .report-body .primary{justify-self:stretch}
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleDisplayName</key><string>OpenVacMap</string>
+    <key>CFBundleName</key><string>OpenVacMap</string>
+    <key>CFBundleExecutable</key><string>OpenVacMap</string>
+    <key>CFBundleIdentifier</key><string>org.openvacmap.app</string>
+    <key>CFBundleIconFile</key><string>AppIcon.icns</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.9.1</string>
+    <key>CFBundleVersion</key><string>16</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>OpenVacMap связывается с выбранным пылесосом Roborock по домашней сети для управления уборкой.</string>
+</dict>
+</plist>

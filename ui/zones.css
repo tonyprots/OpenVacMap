@@ -1,0 +1,10 @@
+.zone-tabs,.zone-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.zone-tabs .tool{background:var(--bg);font-weight:600}
+.zone-tabs .tool[aria-pressed=true]{color:white;background:var(--accent)}
+.zone-tabs [data-act="zones:remove"]{margin-inline-start:auto;color:var(--danger)}
+.zone-tools button,[data-act=goTo]{color:var(--accent);white-space:normal;text-align:start}
+.zone-tools+[data-act=goTo]{margin-top:8px}
+#zone-groups .row{background:var(--bg);white-space:normal}
+#zone-groups .after{display:flex;align-items:center;gap:8px;white-space:nowrap;flex-shrink:0}
+#zone-groups .primary{min-height:44px}
+#zone-groups .error{color:var(--danger)}

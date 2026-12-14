@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+<defs>
+ <linearGradient id="top" x1="0" x2=".74" y1=".04" y2=".92"><stop stop-color="#fff"/><stop offset=".54" stop-color="#f8fafc"/><stop offset="1" stop-color="#ccd4de"/></linearGradient>
+ <linearGradient id="rim"><stop stop-color="#a7b3c2"/><stop offset=".45" stop-color="#f1f3f5"/><stop offset=".76" stop-color="#b5bfcb"/><stop offset="1" stop-color="#8591a0"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="2.6"/></filter>
+</defs>
+<ellipse cx="49" cy="58" rx="39" ry="28" fill="#192b3d" fill-opacity=".29" filter="url(#soft)"/>
+<path d="M7 43v11a41 29 0 0 0 82 0V43Z" fill="#384452"/>
+<path d="M6 42v9a42 28 0 0 0 84 0v-9Z" fill="url(#rim)" stroke="#97a5b3"/>
+<ellipse cx="48" cy="43" rx="42" ry="29" fill="url(#top)" stroke="#a8b4bf"/>
+<ellipse cx="48" cy="43" rx="38" ry="26.5" fill="none" stroke="#bcc8d1"/>
+<path d="M11 45h74M19 54q27 10 58 0" fill="none" stroke="#afb8c4"/>
+<ellipse cx="48" cy="39" rx="15" ry="10" fill="#b3bfca"/>
+<ellipse cx="48" cy="36" rx="13" ry="9" fill="#b23332"/>
+<ellipse cx="48" cy="33" rx="13" ry="8" fill="url(#top)" stroke="#a4b1bf"/>
+<path d="M45 32h6" stroke="#8995a2" stroke-width="2"/>
+<rect x="37" y="58" width="22" height="5" rx="2.5" fill="#9ba8b5"/>
+<path d="M40 60h4m2 0h4m2 0h4" stroke="white" stroke-width="1.5"/>
+<path d="M34 75q14 4 28 0" stroke="#283441" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
