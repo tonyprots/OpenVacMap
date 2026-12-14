@@ -75,7 +75,7 @@ device*.json
 *.mobileprovision
 *.provisionprofile
 
-# Only the reviewed demo screenshots belong in the repository.
+# Only the reviewed app icon and demo screenshots belong in the repository.
 *.png
 *.jpg
 *.jpeg
@@ -93,6 +93,7 @@ device*.json
 *.tar.gz
 *.tgz
 *.7z
+!/docs/icon.png
 !/docs/map-en.png
 !/docs/map-ru.png
 !/docs/map-zh-Hans.png
