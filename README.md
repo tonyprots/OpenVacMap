@@ -10,7 +10,7 @@
 
 Pick rooms, draw zones and follow the route in 2D or 3D.<br>Check the heatmap to see where the robot went this week.
 
-[`v1.9.1`](RELEASES.md) · [`macOS 26+`](#build-on-a-mac) · [`Apple silicon`](#build-on-a-mac) · [`MIT`](LICENSE)
+[`v1.9.1`](https://github.com/tonyprots/OpenVacMap/releases/tag/v1.9.1) · [`macOS 26+`](#build-on-a-mac) · [`Apple silicon`](#build-on-a-mac) · [`MIT`](LICENSE)
 
 **[Demo & source](#downloads)** · **[Install on Mac](#build-on-a-mac)** · **[Models](#compatibility)**
 
@@ -28,9 +28,9 @@ In **Releases → v1.9.1 → Assets**, choose the ZIP for what you want to do.
 
 | File | What to open |
 |---|---|
-| `openvacmap-1.9.1-demo.zip` | Unzip the folder and open `index.html` in a desktop browser. No account or installation needed. |
-| `openvacmap-1.9.1-source.zip` | Unzip the folder and [build the Mac app](#build-on-a-mac) to connect your vacuum. This release ships source code. There is no prebuilt app or DMG. |
-| `sha256.txt` | Compare the hash of the ZIP with the matching line in this file. For example, run `shasum -a 256 openvacmap-1.9.1-source.zip` in the download folder. |
+| [`openvacmap-1.9.1-demo.zip`](https://github.com/tonyprots/OpenVacMap/releases/download/v1.9.1/openvacmap-1.9.1-demo.zip) | Unzip the folder and open `index.html` in a desktop browser. No account or installation needed. |
+| [`openvacmap-1.9.1-source.zip`](https://github.com/tonyprots/OpenVacMap/releases/download/v1.9.1/openvacmap-1.9.1-source.zip) | Unzip the folder and [build the Mac app](#build-on-a-mac) to connect your vacuum. This release ships source code. There is no prebuilt app or DMG. |
+| [`sha256.txt`](https://github.com/tonyprots/OpenVacMap/releases/download/v1.9.1/sha256.txt) | Compare the hash of the ZIP with the matching line in this file. For example, run `shasum -a 256 openvacmap-1.9.1-source.zip` in the download folder. |
 
 **Just browsing the repository?** Choose **Code → Download ZIP** for the current branch. Extract it and open `ui/index.html` locally. Keep the files together. The release checksums apply only to the two named ZIPs above.
 

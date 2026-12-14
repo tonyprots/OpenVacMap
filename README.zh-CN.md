@@ -10,7 +10,7 @@
 
 选择房间或区域，在 2D 或 3D 地图上跟踪清扫轨迹。<br>打开热力图，查看机器人这周去过哪些地方。
 
-[`v1.9.1`](RELEASES.md) · [`macOS 26+`](#在-mac-上安装) · [`Apple silicon`](#在-mac-上安装) · [`MIT`](LICENSE)
+[`v1.9.1`](https://github.com/tonyprots/OpenVacMap/releases/tag/v1.9.1) · [`macOS 26+`](#在-mac-上安装) · [`Apple silicon`](#在-mac-上安装) · [`MIT`](LICENSE)
 
 **[演示和源代码](#下载)** · **[在 Mac 上安装](#在-mac-上安装)** · **[兼容机型](#兼容机型)**
 
@@ -28,9 +28,9 @@
 
 | 文件 | 使用方法 |
 |---|---|
-| `openvacmap-1.9.1-demo.zip` | 解压后，用电脑浏览器打开 `index.html`。无需安装或登录。 |
-| `openvacmap-1.9.1-source.zip` | 解压后[在 Mac 上构建应用](#在-mac-上安装)，即可连接自己的扫地机器人。本版提供源代码，未提供预编译的应用或 DMG 安装包。 |
-| `sha256.txt` | 将压缩包的校验值与文件中对应的一行进行比对。例如，在下载目录中运行 `shasum -a 256 openvacmap-1.9.1-source.zip`。 |
+| [`openvacmap-1.9.1-demo.zip`](https://github.com/tonyprots/OpenVacMap/releases/download/v1.9.1/openvacmap-1.9.1-demo.zip) | 解压后，用电脑浏览器打开 `index.html`。无需安装或登录。 |
+| [`openvacmap-1.9.1-source.zip`](https://github.com/tonyprots/OpenVacMap/releases/download/v1.9.1/openvacmap-1.9.1-source.zip) | 解压后[在 Mac 上构建应用](#在-mac-上安装)，即可连接自己的扫地机器人。本版提供源代码，未提供预编译的应用或 DMG 安装包。 |
+| [`sha256.txt`](https://github.com/tonyprots/OpenVacMap/releases/download/v1.9.1/sha256.txt) | 将压缩包的校验值与文件中对应的一行进行比对。例如，在下载目录中运行 `shasum -a 256 openvacmap-1.9.1-source.zip`。 |
 
 **想体验仓库中的当前版本？** 点击 **Code → Download ZIP**，解压后打开 `ui/index.html`。请保留原有的目录结构。发布页上的校验值仅适用于表中的两个压缩包。
 
